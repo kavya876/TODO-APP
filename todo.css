@@ -1,0 +1,100 @@
+h1{
+    text-align: center;
+    color: rgb(18, 95, 158);
+    font-size: 30px;
+    font-weight: bold;
+}
+.container{
+    border: 2px solid pink;
+    border-radius: 5px;
+    width: 550px;
+    height: auto;
+    display: grid;
+    gap: 5px;
+    margin-left: 30%;
+   padding-top: 10px;
+   padding-bottom: 10px;
+   margin-top: 5%;
+}
+.inner{
+   
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+
+}
+#txt{
+    border: 2px solid rgb(18, 95, 158);
+    height: 20px;
+    border-radius: 5px;
+    width: 200px;
+    margin-left: 40px;
+}
+#btn{
+    background-color:rgb(66, 138, 197) ;
+    border-radius:4px ;
+    height: 25px;
+    border: 2px solid rgb(66, 138, 197);
+    
+}
+ul{
+    display: grid;
+    gap:15px;
+    margin-left: 0px;
+    margin-right: 10px;
+}
+li{
+    border: 1px slategrey;
+    display: flex;
+margin-left: 0px;
+justify-content: space-around;
+    gap:40px;
+    align-items: center;
+    padding: 5px 10px;
+    border-radius: 4px;
+    background-color: #f9f9f9;
+    border-bottom: 1px solid #ccc;
+    
+}
+#delete-btn{
+    background-color:rgb(206, 32, 32) ;
+    border-radius:4px ;
+    height: 25px;
+    border: 2px solid rgb(201, 32, 32);
+}
+#status{
+    background: none;
+    border: none;
+}
+#status:hover{
+    border: 2px solid rgb(22, 74, 134);
+}
+.completed span.task-text {
+    text-decoration: line-through;
+    color: slategrey;
+}
+
+.tick:hover {
+    cursor: pointer;
+    font-size: 20px;
+    border: 2px solid rgb(23, 120, 177);
+    padding: 0;
+}
+#deadline {
+    border: 2px solid rgb(18, 95, 158);
+    height: 20px;
+    border-radius: 5px;
+    width: 140px;
+}
+.deadline {
+    color: crimson;
+    font-size: 12px;
+    font-weight: bold;
+    margin-left: 10px;
+}
+
+
+
+
